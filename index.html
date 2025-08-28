@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolvimento de Sistemas - Etec Vasco Antônio Venchiarutti</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="img/logo.png" alt="Etec Vasco Antônio Venchiarutti" class="logo">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#curso">Curso</a></li>
+                <li><a href="#escola">A Escola</a></li>
+                <li><a href="#mercado">Mercado</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section id="inicio" class="hero">
+        <div class="slider-container">
+            <div class="slide active">
+                <img src="img/hero-programming.png" alt="Programação">
+                <div class="slide-content">
+                    <h1>Desenvolvimento de Sistemas</h1>
+                    <p>Transforme sua paixão por tecnologia em uma carreira de sucesso</p>
+                    <a href="#curso" class="cta-button">Conheça o Curso</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="img/hero-students.png" alt="Estudantes">
+                <div class="slide-content">
+                    <h1>Educação de Qualidade</h1>
+                    <p>Mais de 50 anos formando profissionais qualificados</p>
+                    <a href="#escola" class="cta-button">Sobre a Etec</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="img/hero-technology.png" alt="Tecnologia">
+                <div class="slide-content">
+                    <h1>Tecnologia Avançada</h1>
+                    <p>Laboratórios modernos e equipamentos de última geração</p>
+                    <a href="#contato" class="cta-button">Inscreva-se</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-nav">
+            <button class="prev" onclick="changeSlide(-1)">❮</button>
+            <button class="next" onclick="changeSlide(1)">❯</button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+
+    <!-- Course Overview -->
+    <section id="curso" class="course-overview">
+        <div class="container">
+            <div class="section-header">
+                <h2>Curso Técnico em Desenvolvimento de Sistemas</h2>
+                <p>Forme-se em uma das áreas mais promissoras da tecnologia</p>
+            </div>
+            
+            <div class="course-grid">
+                <div class="course-card">
+                    <div class="card-icon">💻</div>
+                    <h3>Programação</h3>
+                    <p>Aprenda linguagens modernas como Java, Python, JavaScript e frameworks atuais do mercado.</p>
+                </div>
+                <div class="course-card">
+                    <div class="card-icon">🗄️</div>
+                    <h3>Banco de Dados</h3>
+                    <p>Domine MySQL, PostgreSQL e conceitos de modelagem e administração de dados.</p>
+                </div>
+                <div class="course-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Crie aplicações web completas com HTML5, CSS3, JavaScript e frameworks modernos.</p>
+                </div>
+                <div class="course-card">
+                    <div class="card-icon">🔧</div>
+                    <h3>DevOps & Cloud</h3>
+                    <p>Aprenda sobre deploy, CI/CD, Docker, Kubernetes e plataformas de nuvem como AWS e Azure.</p>
+                </div>
+                <div class="course-card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Segurança da Informação</h3>
+                    <p>Desenvolva conhecimentos em cibersegurança, testes de penetração e proteção de dados.</p>
+                </div>
+                <div class="course-card">
+                    <div class="card-icon">📱</div>
+                    <h3>Mobile</h3>
+                    <p>Desenvolva aplicativos para Android e iOS usando tecnologias híbridas.</p>
+                </div>
+            </div>
+
+            <div class="course-details">
+                <div class="details-content">
+                    <h3>Detalhes do Curso</h3>
+                    <ul>
+                        <li><strong>Duração:</strong> 3 semestres (1,5 anos)</li>
+                        <li><strong>Modalidade:</strong> Presencial</li>
+                        <li><strong>Período:</strong> Manhã, Tarde ou Noite</li>
+                        <li><strong>Carga Horária:</strong> 1.200 horas</li>
+                        <li><strong>Certificação:</strong> Técnico em Desenvolvimento de Sistemas</li>
+                    </ul>
+                </div>
+                <div class="details-image">
+                    <img src="img/classroom-coding.png" alt="Sala de aula de programação">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About School -->
+    <section id="escola" class="about-school">
+        <div class="container">
+            <div class="school-banner">
+                <div class="banner-content">
+                    <h2>Etec Vasco Antônio Venchiarutti</h2>
+                    <p>Excelência em educação técnica há mais de 50 anos em Jundiaí</p>
+                </div>
+                <div class="banner-image">
+                    <img src="img/etec-building.png" alt="Prédio da Etec">
+                </div>
+            </div>
+
+            <div class="school-features">
+                <div class="feature">
+                    <div class="feature-icon">🔬</div>
+                    <h3>Laboratórios Modernos</h3>
+                    <p>Equipamentos de última geração para prática profissional</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Professores Qualificados</h3>
+                    <p>Corpo docente especializado com experiência de mercado</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Certificação Reconhecida</h3>
+                    <p>Diploma válido em todo território nacional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Market -->
+    <section id="mercado" class="job-market">
+        <div class="container">
+            <h2>Mercado de Trabalho</h2>
+            <div class="market-stats">
+                <div class="stat">
+                    <h3>85%</h3>
+                    <p>Taxa de empregabilidade dos formados</p>
+                </div>
+                <div class="stat">
+                    <h3>R$ 3.500</h3>
+                    <p>Salário médio inicial</p>
+                </div>
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Vagas abertas mensalmente na região</p>
+                </div>
+            </div>
+
+            <div class="career-paths">
+                <h3>Áreas de Atuação</h3>
+                <div class="paths-grid">
+                    <div class="path">Desenvolvedor Full Stack</div>
+                    <div class="path">Analista de Sistemas</div>
+                    <div class="path">Desenvolvedor Mobile</div>
+                    <div class="path">Administrador de Banco de Dados</div>
+                    <div class="path">Desenvolvedor Front-end</div>
+                    <div class="path">Desenvolvedor Back-end</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informações</h3>
+                    <div class="contact-info-grid">
+                        <div class="info-item">
+                            <strong>Endereço:</strong>
+                            <p>Av. Engenheiro Tasso Pinheiro, 700<br>
+                            Aglomeração Urbana de Jundiaí, Jundiaí - SP, 13210-045</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Telefone:</strong>
+                            <p>(11) 4586-4446</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>E-mail:</strong>
+                            <p>e211dir@cps.sp.gov.br</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Horário de Funcionamento:</strong>
+                            <p>Segunda a Sexta: 7h às 22h<br>
+                            Sábado: 7h às 12h</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.1841095802356!2d-46.87343609999999!3d-23.236386499999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bdcec05aa149d%3A0xf847fe091a31e775!2sEtec%20Vasco%20Ant%C3%B4nio%20Venchiarutti!5e0!3m2!1spt-BR!2sbr!4v1755909225873!5m2!1spt-BR!2sbr" 
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="img/logo.png" alt="Etec Vasco Antônio Venchiarutti">
+                    </div>
+                    <p class="footer-description">
+                        Formando profissionais qualificados em tecnologia há mais de 50 anos. 
+                        Excelência em educação técnica reconhecida em todo o país.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Cursos</h4>
+                    <ul>
+                        <li><a href="#curso">Desenvolvimento de Sistemas</a></li>
+                        <li><a href="#">Informática para Internet</a></li>
+                        <li><a href="#">Redes de Computadores</a></li>
+                        <li><a href="#">Programação de Jogos</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Institucional</h4>
+                    <ul>
+                        <li><a href="#escola">Sobre a Etec</a></li>
+                        <li><a href="#">Processo Seletivo</a></li>
+                        <li><a href="#">Calendário Acadêmico</a></li>
+                        <li><a href="#">Portal do Aluno</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <div class="footer-contact">
+                        <p><strong>📍</strong> Av. Engenheiro Tasso Pinheiro, 700 - Aglomeração Urbana de Jundiaí, Jundiaí - SP, 13210-045</p>
+                        <p><strong>📞</strong> (11) 4586-4446</p>
+                        <p><strong>✉️</strong> e211dir@cps.sp.gov.br</p>
+                        <p><strong>🕒</strong> Seg-Sex: 7h às 22h | Sáb: 7h às 12h</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Etec Vasco Antônio Venchiarutti. Todos os direitos reservados.</p>
+                    <p>Centro Paula Souza - Governo do Estado de São Paulo</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                    <a href="#" aria-label="YouTube">📺</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
